@@ -1,0 +1,10 @@
+{
+  "meal_limit_eur": 30.00,
+  "client_meal_limit_eur": 80.00,
+  "accommodation_limit_per_night_eur": 120.00,
+  "manual_review_above_eur": 200.00,
+  "night_taxi_from_hour": 22,
+  "night_taxi_to_hour": 6,
+  "amount_mismatch_decision": "REJECTED",
+  "missing_purpose_decision": "REJECTED"
+}
